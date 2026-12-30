@@ -4,7 +4,8 @@
 
 There are different inference engines to serve LLM. Each engine produces different speeds and performance results for the same model. We will use a simple **SmolLM-135M** model for this lab. This model is small enough to run on CPU directly. 
 
-We will compare performance for HuggingFace transformer and vLLM engines for the same model. HuggingFace is the simplest way to run a model. It is good for local use and when there is only a single user. vLLM provides high throughput and is great to support multiple users as it optimizes VRAM usage through Paged Attention and continuous batching.
+We will compare performance for HuggingFace transformer, vLLM and Ollama engines for the same model. HuggingFace is the simplest way to run a model. It is good for local use and when there is only a single user. vLLM provides high throughput and is great to support multiple users as it optimizes VRAM usage through Paged Attention and continuous batching. Ollama inference server runs locally and interact with your python application using HTTP APIs. Ollama is mainly preferred for single users with focus on CPU/RAM optimization. 
+ 
 There are different inference engines to serve LLM. Each engine produces different speeds for the same model. We will be using a simple SmolLM-135M model for this lab. This model is small enough to run on CPU directly. 
 
 We will compare performance for HuggingFace transformer and vLLM. HuggingFace is the simplest way to run a model. It is good for local use and when there is only a single user. vLLM provides high throughput and is great to support multiple users as it optimizes VRAM usage through Paged Attention and continuous batching.
